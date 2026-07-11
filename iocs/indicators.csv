@@ -1,0 +1,9 @@
+type,value,description,first_seen
+ip,23.229.177.130,Compromised website serving injected EITest redirect script,2016-12-16 02:59
+ip,195.133.49.182,Rig-V exploit kit gate/landing page,2016-12-16
+domain,hit.thincoachmd.com,Cerber ransomware payload delivery host (disguised search redirect),2016-12-16
+file_size,245715,Content-Length of Cerber payload delivered via HTTP (application/x-msdownload),2016-12-16
+ip_range,1.11.32.0/24,Cerber post-infection UDP beacon destination range (port 6892),2016-12-16
+port,6892,UDP port used for Cerber post-infection beaconing,2016-12-16
+victim_ip,10.12.15.103,Internal infected host,2016-12-16
+pcap_sha256,94459fd33533afc168b47bb9757a33281b4b2f6d48e67f0880c5f270359ac02c,SHA256 of the analyzed pcap file itself (chain of custody),2016-12-16
